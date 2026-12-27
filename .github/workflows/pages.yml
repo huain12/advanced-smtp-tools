@@ -36,6 +36,7 @@ jobs:
           fi
           echo "Site root: $SRC"
           cp -a "$SRC"/. _site/
+          cp -a google23948f65908bc3e6.html _site/
           ls -la _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
